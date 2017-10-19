@@ -1,0 +1,1 @@
+Yeah how do I get NERDTree to show dot files
