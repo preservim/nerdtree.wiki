@@ -1,6 +1,3 @@
-F.A.Q.
-------
-
 > How do I switch between the different windows?
 
 Press `Ctrl+ww`.
