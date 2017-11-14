@@ -57,3 +57,7 @@ Use these variables in your vimrc. Note that below are default arrow symbols.
 
     let g:NERDTreeDirArrowExpandable = '▸'
     let g:NERDTreeDirArrowCollapsible = '▾'
+
+## How can I open files, directories, and bookmarks in new tabs?
+
+Use the `t` and `T` mappings in the NERDTree window.  The new tab will open at the end of all open tabs.
