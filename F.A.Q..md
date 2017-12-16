@@ -3,6 +3,7 @@
 Press `<C-W>w`.
 
 Also you can switch between windows faster by their direction:
+
  "Switch between different windows by their direction
 
 `no <C-j> <C-w>j` "switching to below window 
