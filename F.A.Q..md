@@ -3,11 +3,13 @@
 Press `<C-W>w`.
 
 Also you can switch windows faster by their direction:
-`"Switching windows by direction` 
+
+`"Switching windows by direction`
 `no <C-j> <C-w>j`
 `no <C-k> <C-w>k`
 `no <C-l> <C-w>l`
 `no <C-h> <C-w>h`
+
 Put the above lines in your vimrc, so now you can switch between different windows by their direction easier and faster.
 
 ## What is a buffer, a window, a tab?
