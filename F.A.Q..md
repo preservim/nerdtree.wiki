@@ -1,6 +1,7 @@
 ## How do I switch between the different windows?
 
 Press `<C-W>w`.
+
 Also you can switch windows faster by their direction:
 `"Switching windows by direction` 
 `no <C-j> <C-w>j`
